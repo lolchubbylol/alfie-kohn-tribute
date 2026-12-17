@@ -10,7 +10,7 @@
     "generate-audio": "node generate-audio.cjs"
   },
   "devDependencies": {
-    "vite": "^7.3.7"
+    "vite": "^7.3.8"
   },
   "dependencies": {
     "@types/three": "^0.180.0",
